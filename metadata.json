@@ -1,0 +1,5 @@
+{
+  "name": "Hotel Call Intelligence Dashboard",
+  "description": "A dashboard for analyzing hotel call data, identifying caller types, measuring resolution times, and generating post-call reports.",
+  "requestFramePermissions": []
+}
